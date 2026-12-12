@@ -1,0 +1,245 @@
+// Theme presets, wallpapers, emojis, reactions, and stickers
+
+export const THEMES = {
+  night: {
+    id: 'night',
+    name: 'Night',
+    isDark: true,
+    vars: {
+      '--bg-app': '#0e1621',
+      '--bg-sidebar': '#17212b',
+      '--bg-sidebar-hover': '#202b36',
+      '--bg-sidebar-active': '#2b5278',
+      '--bg-header': '#17212b',
+      '--bg-input': '#242f3d',
+      '--bg-bubble-in': '#182533',
+      '--bg-bubble-out': '#2b5278',
+      '--bg-bubble-out-hover': '#315d88',
+      '--bg-modal': '#17212b',
+      '--bg-elevated': '#202b36',
+      '--bg-badge': '#3e546a',
+      '--bg-badge-unread': '#2ea6ff',
+      '--bg-badge-muted': '#3e546a',
+      '--text-primary': '#f5f5f5',
+      '--text-secondary': '#7f91a4',
+      '--text-muted': '#5c6e80',
+      '--text-accent': '#6ab3f3',
+      '--text-out-time': '#8cb4d8',
+      '--accent': '#2ea6ff',
+      '--accent-hover': '#2295eb',
+      '--border': '#0f1822',
+      '--border-light': '#222e3a',
+      '--danger': '#ef5350',
+      '--success': '#4caf50',
+      '--shadow': '0 8px 28px rgba(0, 0, 0, 0.45)',
+    },
+  },
+  day: {
+    id: 'day',
+    name: 'Day Classic',
+    isDark: false,
+    vars: {
+      '--bg-app': '#e7ebf0',
+      '--bg-sidebar': '#ffffff',
+      '--bg-sidebar-hover': '#f4f4f5',
+      '--bg-sidebar-active': '#3390ec',
+      '--bg-header': '#ffffff',
+      '--bg-input': '#f4f4f5',
+      '--bg-bubble-in': '#ffffff',
+      '--bg-bubble-out': '#eeffde',
+      '--bg-bubble-out-hover': '#e3f9cf',
+      '--bg-modal': '#ffffff',
+      '--bg-elevated': '#f4f4f5',
+      '--bg-badge': '#dfe1e5',
+      '--bg-badge-unread': '#3390ec',
+      '--bg-badge-muted': '#c4c9cc',
+      '--text-primary': '#000000',
+      '--text-secondary': '#707579',
+      '--text-muted': '#9aa0a6',
+      '--text-accent': '#3390ec',
+      '--text-out-time': '#4fae4e',
+      '--accent': '#3390ec',
+      '--accent-hover': '#2580db',
+      '--border': '#dadce0',
+      '--border-light': '#e8eaed',
+      '--danger': '#e53935',
+      '--success': '#4fae4e',
+      '--shadow': '0 8px 28px rgba(0, 0, 0, 0.14)',
+    },
+  },
+  amoled: {
+    id: 'amoled',
+    name: 'Midnight AMOLED',
+    isDark: true,
+    vars: {
+      '--bg-app': '#000000',
+      '--bg-sidebar': '#0c0c0e',
+      '--bg-sidebar-hover': '#16161a',
+      '--bg-sidebar-active': '#6c5ce7',
+      '--bg-header': '#0c0c0e',
+      '--bg-input': '#18181d',
+      '--bg-bubble-in': '#16161a',
+      '--bg-bubble-out': '#5647c9',
+      '--bg-bubble-out-hover': '#6353db',
+      '--bg-modal': '#101014',
+      '--bg-elevated': '#1a1a20',
+      '--bg-badge': '#2c2c35',
+      '--bg-badge-unread': '#7c6cf0',
+      '--bg-badge-muted': '#2c2c35',
+      '--text-primary': '#ffffff',
+      '--text-secondary': '#8e8ea0',
+      '--text-muted': '#5c5c6e',
+      '--text-accent': '#9c8eff',
+      '--text-out-time': '#c7bfff',
+      '--accent': '#7c6cf0',
+      '--accent-hover': '#6c5ce7',
+      '--border': '#1a1a20',
+      '--border-light': '#24242c',
+      '--danger': '#ff5252',
+      '--success': '#00e676',
+      '--shadow': '0 10px 32px rgba(0, 0, 0, 0.7)',
+    },
+  },
+  tinted: {
+    id: 'tinted',
+    name: 'Ocean Teal',
+    isDark: true,
+    vars: {
+      '--bg-app': '#0b191e',
+      '--bg-sidebar': '#112228',
+      '--bg-sidebar-hover': '#192f37',
+      '--bg-sidebar-active': '#1c656d',
+      '--bg-header': '#112228',
+      '--bg-input': '#1a3038',
+      '--bg-bubble-in': '#142930',
+      '--bg-bubble-out': '#1b5e66',
+      '--bg-bubble-out-hover': '#216e77',
+      '--bg-modal': '#112228',
+      '--bg-elevated': '#182e36',
+      '--bg-badge': '#28454f',
+      '--bg-badge-unread': '#26c6da',
+      '--bg-badge-muted': '#28454f',
+      '--text-primary': '#ecf8fa',
+      '--text-secondary': '#7aa2ac',
+      '--text-muted': '#52757e',
+      '--text-accent': '#4dd0e1',
+      '--text-out-time': '#96dfe8',
+      '--accent': '#26c6da',
+      '--accent-hover': '#00acc1',
+      '--border': '#0c1a1f',
+      '--border-light': '#1d363f',
+      '--danger': '#ef5350',
+      '--success': '#4caf50',
+      '--shadow': '0 8px 28px rgba(0, 0, 0, 0.45)',
+    },
+  },
+};
+
+export const WALLPAPERS = [
+  {
+    id: 'doodle-dark',
+    name: 'Telegram Pattern',
+    style: {
+      backgroundColor: '#0e1621',
+      backgroundImage:
+        'radial-gradient(circle at 20% 30%, rgba(46,166,255,0.08) 0%, transparent 45%), radial-gradient(circle at 80% 70%, rgba(106,179,243,0.07) 0%, transparent 45%)',
+    },
+  },
+  {
+    id: 'emerald-gradient',
+    name: 'Emerald Mist',
+    style: {
+      background: 'linear-gradient(135deg, #0f2027 0%, #203a43 50%, #2c5364 100%)',
+    },
+  },
+  {
+    id: 'aurora-purple',
+    name: 'Aurora',
+    style: {
+      background: 'linear-gradient(135deg, #141e30 0%, #243b55 50%, #2b1f4c 100%)',
+    },
+  },
+  {
+    id: 'classic-light',
+    name: 'Classic Mint',
+    style: {
+      background: 'linear-gradient(135deg, #d7e4d0 0%, #c6dec6 50%, #b8d8d8 100%)',
+    },
+  },
+  {
+    id: 'sunset-warm',
+    name: 'Warm Dusk',
+    style: {
+      background: 'linear-gradient(135deg, #231520 0%, #3b2232 50%, #1d2236 100%)',
+    },
+  },
+  {
+    id: 'solid-clean',
+    name: 'Minimal Solid',
+    style: {
+      background: 'var(--bg-app)',
+    },
+  },
+];
+
+export const REACTION_EMOJIS = ['👍', '❤️', '🔥', '😂', '😮', '😢', '🙏', '🎉', '👏', '🤯'];
+
+export const EMOJI_CATEGORIES = [
+  {
+    name: 'Smileys',
+    emojis: [
+      '😀', '😃', '😄', '😁', '😆', '😅', '🤣', '😂', '🙂', '😉', '😊', '😇',
+      '🥰', '😍', '🤩', '😘', '😋', '😜', '🤪', '🤨', '🧐', '🤓', '😎', '🥳',
+      '😏', '😒', '😞', '😔', '😟', '😕', '🙁', '😣', '😖', '😫', '😩', '🥺',
+      '😢', '😭', '😤', '😠', '😡', '🤬', '🤯', '😳', '🥵', '🥶', '😱', '😨',
+    ],
+  },
+  {
+    name: 'Gestures',
+    emojis: [
+      '👍', '👎', '👌', '🤌', '✌️', '🤞', '🤟', '🤘', '🤙', '👈', '👉', '👆',
+      '👇', '☝️', '👋', '🤚', '🖐️', '✋', '👏', '🙌', '👐', '🤝', '🙏', '💪',
+    ],
+  },
+  {
+    name: 'Hearts & Objects',
+    emojis: [
+      '❤️', '🧡', '💛', '💚', '💙', '💜', '🖤', '🤍', '💔', '❤️‍🔥', '💯', '💢',
+      '💥', '💫', '💦', '🔥', '✨', '🌟', '🎉', '🎊', '🎈', '🎁', '🏆', '🚀',
+      '💻', '📱', '⚡', '🎧', '🎮', '📷', '🎵', '✅',
+    ],
+  },
+];
+
+export const STICKERS = [
+  { id: 'stk-rocket', emoji: '🚀', label: 'To the Moon!', bg: 'linear-gradient(135deg, #3b82f6, #8b5cf6)' },
+  { id: 'stk-fire', emoji: '🔥', label: 'On Fire!', bg: 'linear-gradient(135deg, #f97316, #ef4444)' },
+  { id: 'stk-cool', emoji: '😎', label: 'Cool Vibes', bg: 'linear-gradient(135deg, #06b6d4, #3b82f6)' },
+  { id: 'stk-party', emoji: '🥳', label: 'Celebrate!', bg: 'linear-gradient(135deg, #ec4899, #f59e0b)' },
+  { id: 'stk-love', emoji: '🥰', label: 'Love It', bg: 'linear-gradient(135deg, #f43f5e, #fb7185)' },
+  { id: 'stk-mindblown', emoji: '🤯', label: 'Mind Blown', bg: 'linear-gradient(135deg, #a855f7, #ec4899)' },
+  { id: 'stk-100', emoji: '💯', label: '100% Agreed', bg: 'linear-gradient(135deg, #10b981, #059669)' },
+  { id: 'stk-laugh', emoji: '🤣', label: 'Haha!', bg: 'linear-gradient(135deg, #eab308, #f97316)' },
+  { id: 'stk-sleep', emoji: '😴', label: 'Good Night', bg: 'linear-gradient(135deg, #312e81, #4f46e5)' },
+  { id: 'stk-coffee', emoji: '☕', label: 'Coffee Time', bg: 'linear-gradient(135deg, #78350f, #b45309)' },
+  { id: 'stk-code', emoji: '👨‍💻', label: 'Coding...', bg: 'linear-gradient(135deg, #0f172a, #334155)' },
+  { id: 'stk-clap', emoji: '👏', label: 'Bravo!', bg: 'linear-gradient(135deg, #14b8a6, #0ea5e9)' },
+];
+
+export const GIF_ITEMS = [
+  { id: 'gif-1', title: 'Typing Fast', emoji: '⌨️💨', caption: 'CODING INTENSIFIES', color: '#1e293b' },
+  { id: 'gif-2', title: 'Thumbs Up', emoji: '👍✨', caption: 'APPROVED!', color: '#065f46' },
+  { id: 'gif-3', title: 'Dance Party', emoji: '🕺💃', caption: 'FRIDAY MOOD', color: '#701a75' },
+  { id: 'gif-4', title: 'Mind Blown', emoji: '🌌🤯', caption: 'WHOA...', color: '#312e81' },
+  { id: 'gif-5', title: 'Rocket Launch', emoji: '🚀🌕', caption: 'SHIPPED IT!', color: '#1e3a8a' },
+  { id: 'gif-6', title: 'Facepalm', emoji: '🤦‍♂️', caption: 'BRUH...', color: '#7f1d1d' },
+];
+
+export const AVATAR_COLORS = [
+  'linear-gradient(135deg, #ff516a, #ff885e)',
+  'linear-gradient(135deg, #ffa85c, #ffcd6a)',
+  'linear-gradient(135deg, #54cb68, #a0de7e)',
+  'linear-gradient(135deg, #2a9ef1, #72d5fd)',
+  'linear-gradient(135deg, #665fff, #82b1ff)',
+  'linear-gradient(135deg, #d669ed, #e0a2f3)',
+];
